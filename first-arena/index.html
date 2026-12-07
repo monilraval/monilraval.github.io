@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>First Arena Kebap · Veggi &amp; More – Döner im Rosental, Kaufbeuren</title>
+<meta name="description" content="First Arena im Rosental 25, Kaufbeuren: Döner, Dürüm, Falafel, Pide, Börek und Baklava – seit 1995. Zum Mitnehmen oder vor Ort.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#f3ebde">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="First Arena Kebap · Veggi & More – Kaufbeuren">
+<meta property="og:description" content="Döner, Dürüm, Falafel, Pide und Baklava im Rosental – seit 1995.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/BigShouldersDisplay.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"First Arena Kebap Veggi & More","servesCuisine":["Döner","Türkisch","Vegetarisch"],"telephone":"+49 8341 7151549","priceRange":"€",
+"address":{"@type":"PostalAddress","streetAddress":"Rosental 25","postalCode":"87600","addressLocality":"Kaufbeuren","addressCountry":"DE"},
+"geo":{"@type":"GeoCoordinates","latitude":47.8807299,"longitude":10.6236046},
+"openingHoursSpecification":[
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"09:30","closes":"22:30"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Tuesday","opens":"09:00","closes":"22:30"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday"],"opens":"09:30","closes":"22:30"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"09:30","closes":"23:00"},
+{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:30","closes":"22:00"}],
+"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"609"}}
+</script>
+<style>
+html,body{background:#f3ebde}
+@font-face{font-family:"Shoulders";src:url(fonts/BigShouldersDisplay.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Figtree";src:url(fonts/Figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{
+  --paper:#f3ebde; --paper-2:#ebe0cf; --ink:#1b1511; --ink-2:#4a3f37; --muted:#7a6c60;
+  --red:#c63a20; --red-ink:#a52d16; --board:#151210; --board-line:#3a302a; --cream:#f6eee1;
+  --rule:rgba(27,21,17,.14);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --wrap:min(1240px, 100% - 40px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:rgba(198,58,32,.25)}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:var(--wrap);margin-inline:auto}
+.display{font-family:Shoulders,Impact,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-.01em;line-height:.86}
+.label{font-size:12.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.num{font-variant-numeric:tabular-nums}
+
+/* demo strip */
+.demo{background:var(--ink);color:var(--cream);font-size:13px;text-align:center;padding:8px 16px;line-height:1.35}
+.demo b{color:#ffb7a5;font-weight:700}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(243,235,222,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-bottom-color:var(--rule)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{display:block;font-family:Shoulders,sans-serif;font-weight:900;font-size:27px;line-height:.9;letter-spacing:.005em;text-transform:uppercase}
+.brand small{display:block;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-top:3px}
+.links{display:flex;gap:30px;font-weight:600;font-size:15px}
+.links a{position:relative;padding:6px 0}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.links a:hover::after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:15.5px;transition:transform .2s var(--ease),background .2s,color .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-ink)}
+.btn-ink{background:var(--ink);color:var(--cream)}
+.btn-ink:hover{background:#000}
+.btn-line{border:2px solid var(--ink);color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+.btn svg{width:18px;height:18px}
+
+/* hero */
+.hero{padding:56px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:stretch}
+.eyebrow{display:flex;align-items:center;gap:12px;color:var(--ink-2)}
+.eyebrow i{display:block;width:40px;height:2px;background:var(--red)}
+.hero h1{font-size:clamp(56px,7.4vw,120px);margin:22px 0 0}
+.hero h1 .line{white-space:nowrap}
+.hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
+.hero h1 .line span{display:block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
+.hero h1 .line:nth-child(2) span{animation-delay:.12s}
+.hero h1 .line:nth-child(3) span{animation-delay:.24s}
+.hero h1 em{font-style:normal;color:var(--red)}
+@keyframes rise{to{transform:none}}
+.lede{max-width:34rem;margin-top:28px;font-size:clamp(17px,1.4vw,19.5px);color:var(--ink-2)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.fade{opacity:0;transform:translateY(18px);animation:fadeup .9s var(--ease) forwards}
+.d1{animation-delay:.35s}.d2{animation-delay:.5s}.d3{animation-delay:.65s}
+@keyframes fadeup{to{opacity:1;transform:none}}
+
+.sign{position:relative;border-radius:28px;background:var(--red);color:var(--cream);overflow:hidden;min-height:520px;display:grid;place-items:center;isolation:isolate}
+.sign .tiles{position:absolute;inset:0;z-index:-1;opacity:.2}
+.sign .frame{position:absolute;inset:14px;border:1.5px solid rgba(246,238,225,.55);border-radius:18px;pointer-events:none}
+.stamp{position:relative;width:min(78%,340px);aspect-ratio:1}
+.stamp .ring{position:absolute;inset:0;animation:spin 48s linear infinite}
+.stamp .core{position:absolute;inset:22%;border-radius:50%;background:var(--cream);color:var(--red);display:grid;place-items:center;text-align:center;box-shadow:0 10px 30px rgba(60,10,0,.25)}
+.stamp .core b{display:block;font-family:Shoulders,sans-serif;font-weight:900;font-size:clamp(54px,6vw,82px);line-height:.8;letter-spacing:-.01em}
+.stamp .core small{display:block;font-size:11px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--ink);margin-top:8px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.sign .corner{position:absolute;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,238,225,.85)}
+.sign .tl{top:30px;left:32px}.sign .tr{top:30px;right:32px}.sign .bl{bottom:28px;left:32px}.sign .br{bottom:28px;right:32px}
+
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:56px;border-top:2px solid var(--ink)}
+.facts>div{padding:20px 24px 22px 0}
+.facts>div+div{padding-left:24px;border-left:1px solid var(--rule)}
+.facts b{display:block;font-family:Shoulders,sans-serif;font-weight:800;font-size:40px;line-height:1;letter-spacing:-.01em}
+.facts span{font-size:14.5px;color:var(--muted)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#2f8a4a;margin-right:8px;vertical-align:middle}
+.dot.off{background:var(--red)}
+
+/* ticker */
+.ticker{margin-top:72px;background:var(--ink);color:var(--cream);overflow:hidden;padding:18px 0;border-block:4px solid var(--red)}
+.ticker .track{display:flex;width:max-content;animation:marquee 38s linear infinite}
+.ticker span{font-family:Shoulders,sans-serif;font-weight:800;font-size:34px;text-transform:uppercase;letter-spacing:.02em;padding-right:28px;white-space:nowrap}
+.ticker span::after{content:"✦";color:var(--red);font-size:20px;padding-left:28px;vertical-align:middle}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* section heads */
+section{scroll-margin-top:80px}
+.head{display:grid;grid-template-columns:auto 1fr;gap:12px 40px;align-items:end;margin-bottom:48px}
+.head .idx{font-family:Shoulders,sans-serif;font-weight:800;font-size:18px;color:var(--red);letter-spacing:.06em}
+.head h2{font-size:clamp(48px,7vw,104px);grid-column:1/-1}
+.head p{grid-column:1/-1;max-width:38rem;color:var(--ink-2)}
+
+/* menu board */
+.karte{padding:128px 0 120px}
+.board{background:var(--board);color:var(--cream);border-radius:20px;padding:clamp(24px,4vw,56px);position:relative;box-shadow:0 1px 0 rgba(255,255,255,.04) inset,0 24px 60px -24px rgba(27,21,17,.55)}
+.board::before{content:"";position:absolute;inset:10px;border:1px solid var(--board-line);border-radius:14px;pointer-events:none}
+.board-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px dashed var(--board-line);margin-bottom:8px}
+.board-top .display{font-size:clamp(30px,3.4vw,46px);color:var(--cream)}
+.board-top .display em{font-style:normal;color:#ff7a5c}
+.note{font-size:13.5px;color:#d9cbb8;background:rgba(255,255,255,.06);border:1px solid var(--board-line);padding:8px 14px;border-radius:999px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px}
+.cat{padding-top:30px}
+.cat h3{font-family:Shoulders,sans-serif;font-weight:800;font-size:28px;letter-spacing:.03em;text-transform:uppercase;color:#ff7a5c;display:flex;align-items:baseline;gap:10px}
+.cat h3 small{font-family:Figtree,sans-serif;font-size:11px;font-weight:700;letter-spacing:.2em;color:#9c8c7c}
+.item{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px solid var(--board-line)}
+.item:last-child{border-bottom:0}
+.item b{font-weight:700;font-size:17.5px}
+.item i{border-bottom:2px dotted #4d423a;transform:translateY(-4px)}
+.item>span{font-family:Shoulders,sans-serif;font-weight:700;font-size:20px;color:#9c8c7c}
+.item p{grid-column:1/-1;font-size:14px;color:#b8a996;margin-top:-4px}
+.tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#8fd39f;border:1px solid #3d6b49;border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:2px}
+.sauces{margin-top:30px;padding-top:22px;border-top:1px dashed var(--board-line);display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#d9cbb8;font-size:14.5px}
+.sauces b{font-family:Shoulders,sans-serif;font-weight:800;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);margin-right:6px}
+.sauces span{border:1px solid var(--board-line);border-radius:999px;padding:6px 14px}
+
+/* story */
+.story{padding:40px 0 128px}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:start}
+.big1995{font-family:Shoulders,sans-serif;font-weight:900;font-size:clamp(120px,22vw,320px);line-height:.78;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:2px var(--ink);position:sticky;top:110px}
+.big1995 span{display:block;font-size:.11em;letter-spacing:.14em;-webkit-text-stroke:0;color:var(--red);margin-top:18px;line-height:1}
+.timeline{list-style:none;border-left:2px solid var(--ink);margin-top:10px}
+.timeline li{position:relative;padding:0 0 44px 36px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-9px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--paper);border:3px solid var(--red)}
+.timeline .yr{font-family:Shoulders,sans-serif;font-weight:800;font-size:30px;line-height:1;color:var(--red)}
+.timeline h3{font-size:22px;line-height:1.25;margin:8px 0 6px}
+.timeline p{color:var(--ink-2);max-width:34rem}
+
+/* reviews */
+.reviews{background:var(--paper-2);padding:120px 0;border-block:1px solid var(--rule)}
+.rv-top{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:48px}
+.score{display:flex;align-items:flex-end;gap:18px}
+.score b{font-family:Shoulders,sans-serif;font-weight:900;font-size:clamp(96px,12vw,150px);line-height:.8}
+.stars{color:var(--red);font-size:22px;letter-spacing:3px}
+.score small{display:block;color:var(--muted);font-size:14.5px;margin-top:6px}
+.quotes{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+.q{background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:30px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.q blockquote{font-size:18px;line-height:1.5}
+.q:first-child blockquote{font-family:Shoulders,sans-serif;font-weight:700;font-size:clamp(26px,2.5vw,34px);line-height:1.08;text-transform:none;letter-spacing:0}
+.q blockquote::before{content:"“";display:block;font-family:Shoulders,sans-serif;font-weight:900;font-size:64px;line-height:.6;color:var(--red);margin-bottom:10px}
+.q cite{font-style:normal;font-size:13.5px;color:var(--muted)}
+.disclaim{margin-top:18px;font-size:13px;color:var(--muted)}
+
+/* visit */
+.visit{padding:128px 0}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.card{border:2px solid var(--ink);border-radius:24px;padding:clamp(24px,3vw,40px)}
+.card h3{font-family:Shoulders,sans-serif;font-weight:800;font-size:30px;text-transform:uppercase;letter-spacing:.02em;margin-bottom:18px}
+.hours{width:100%;border-collapse:collapse;font-size:16.5px}
+.hours td{padding:11px 0;border-bottom:1px solid var(--rule)}
+.hours td:last-child{text-align:right;font-weight:600}
+.hours tr.today td{color:var(--red);font-weight:800}
+.hours tr.today td:first-child::after{content:" · heute";font-weight:600;font-size:13px}
+.addr{font-family:Shoulders,sans-serif;font-weight:800;font-size:clamp(44px,5vw,64px);line-height:.9;text-transform:uppercase}
+.addr small{display:block;font-family:Figtree,sans-serif;font-weight:500;font-size:17px;text-transform:none;color:var(--ink-2);margin-top:12px;line-height:1.4}
+.addr-card{background:var(--ink);color:var(--cream);border-color:var(--ink);display:flex;flex-direction:column;justify-content:space-between;gap:32px;position:relative;overflow:hidden}
+.addr-card .tiles{position:absolute;right:-60px;bottom:-60px;width:320px;opacity:.12;pointer-events:none}
+.addr-card .addr small{color:#cdbfae}
+.addr-card .btn-line{border-color:var(--cream);color:var(--cream)}
+.addr-card .btn-line:hover{background:var(--cream);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13.5px;font-weight:600;border:1px solid rgba(246,238,225,.3);border-radius:999px;padding:6px 14px}
+
+/* footer */
+footer{border-top:2px solid var(--ink);padding:48px 0 120px;font-size:14.5px;color:var(--ink-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer a:hover{color:var(--red)}
+
+/* mobile bar */
+.mbar{display:none}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .hero-grid{grid-template-columns:1fr}
+  .sign{min-height:380px}
+  .cols{grid-template-columns:1fr 1fr}
+  .story-grid{grid-template-columns:1fr;gap:40px}
+  .big1995{position:static}
+  .quotes{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  :root{--wrap:min(1240px, 100% - 32px)}
+  .links{display:none}
+  .nav .btn{min-height:42px;padding:0 16px;font-size:14px}
+  .brand b{font-size:23px}
+  .hero{padding-top:36px}
+  .hero h1{font-size:clamp(54px,16.5vw,92px)}
+  .cta .btn{flex:1 1 100%}
+  .facts{grid-template-columns:1fr}
+  .facts>div{padding:16px 0}
+  .facts>div+div{padding-left:0;border-left:0;border-top:1px solid var(--rule)}
+  .cols{grid-template-columns:1fr}
+  .ticker span{font-size:26px}
+  .karte,.visit{padding:88px 0}
+  .reviews{padding:88px 0}
+  .story{padding-bottom:88px}
+  .sign .corner{font-size:10px;letter-spacing:.16em}
+  .sign .tl,.sign .bl{left:24px}.sign .tr,.sign .br{right:24px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px max(10px,env(safe-area-inset-bottom));background:rgba(243,235,222,.96);border-top:1px solid var(--rule);backdrop-filter:blur(10px)}
+  .mbar .btn{min-height:50px}
+}
+@media (max-width:380px){
+  .brand small{letter-spacing:.12em}
+  .item{grid-template-columns:1fr auto}
+  .item i{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .hero h1 .line span,.fade{transform:none;opacity:1}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="demo" role="note"><b>Website-Entwurf</b> von ClarusHorizon für First Arena – nicht die offizielle Seite. Inhalte aus öffentlichen Angaben, Preise folgen.</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="First Arena – zum Seitenanfang">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c63a20"/><path fill="#f6eee1" d="M20 6l3.9 6.6 7.5-1.7-1.7 7.5L36.3 22l-6.6 3.9 1.7 7.5-7.5-1.7L20 38.3l-3.9-6.6-7.5 1.7 1.7-7.5L3.7 22l6.6-3.6-1.7-7.5 7.5 1.7z" transform="translate(0 -2)"/><circle cx="20" cy="20" r="5.2" fill="#c63a20"/></svg>
+      <span><b>First Arena</b><small>Kebap · Veggi &amp; More</small></span>
+    </a>
+    <nav class="links" aria-label="Hauptmenü">
+      <a href="#karte">Speisekarte</a>
+      <a href="#geschichte">Seit 1995</a>
+      <a href="#besuch">Besuch</a>
+    </nav>
+    <a class="btn btn-ink" href="tel:+4983417151549"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Anrufen</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="h1">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow label fade"><i></i>Rosental 25 · Kaufbeuren</p>
+          <h1 id="h1" class="display">
+            <span class="line"><span>Das Original</span></span>
+            <span class="line"><span>im Rosental.</span></span>
+            <span class="line"><span><em>Seit 1995.</em></span></span>
+          </h1>
+          <p class="lede fade d1">Der Döner, für den man in Kaufbeuren gern Schlange steht: Döner, Dürüm, Falafel, Pide und Baklava. Zum Mitnehmen oder gemütlich oben im ersten Stock.</p>
+          <div class="cta fade d2">
+            <a class="btn btn-red" href="#karte">Speisekarte ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-line" href="tel:+4983417151549">08341 7151549</a>
+          </div>
+        </div>
+
+        <div class="sign fade d1" aria-hidden="true">
+          <svg class="tiles" width="100%" height="100%"><defs><pattern id="star" width="64" height="64" patternUnits="userSpaceOnUse"><g fill="none" stroke="#f6eee1" stroke-width="1.6"><path d="M32 6l7.6 18.4L58 32l-18.4 7.6L32 58l-7.6-18.4L6 32l18.4-7.6z"/><path d="M13.6 13.6L32 21.2l18.4-7.6-7.6 18.4 7.6 18.4L32 42.8l-18.4 7.6 7.6-18.4z"/><circle cx="32" cy="32" r="5"/><path d="M0 0l6 6M64 0l-6 6M0 64l6-6M64 64l-6-6"/></g></pattern></defs><rect width="100%" height="100%" fill="url(#star)"/></svg>
+          <div class="frame"></div>
+          <span class="corner tl">Kebap</span><span class="corner tr">Veggi &amp; More</span>
+          <span class="corner bl">Kaufbeuren</span><span class="corner br">Rosental 25</span>
+          <div class="stamp">
+            <svg class="ring" viewBox="0 0 300 300"><defs><path id="circ" d="M150 150m-118 0a118 118 0 1 1 236 0a118 118 0 1 1 -236 0"/></defs><circle cx="150" cy="150" r="146" fill="none" stroke="#f6eee1" stroke-width="2"/><circle cx="150" cy="150" r="96" fill="none" stroke="#f6eee1" stroke-width="1.5" stroke-dasharray="2 6"/><text fill="#f6eee1" font-family="Figtree, sans-serif" font-weight="800" font-size="18"><textPath href="#circ" textLength="738" lengthAdjust="spacing">DAS ORIGINAL ✦ FIRST ARENA ✦ DÖNER SEIT 1995 ✦ </textPath></text></svg>
+            <div class="core"><div><small>seit</small><b>1995</b><small>im Rosental</small></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="facts fade d3">
+        <div><b class="num">4,8 <span style="color:var(--red);font-size:.6em">★</span></b><span>aus 609 Google-Bewertungen</span></div>
+        <div><b id="openText">Täglich</b><span id="openSub">geöffnet, Mo–So</span></div>
+        <div><b>30+ Jahre</b><span>Döner im Rosental</span></div>
+      </div>
+    </div>
+
+    <div class="ticker" aria-hidden="true"><div class="track">
+      <span>Döner</span><span>Dürüm</span><span>Falafel</span><span>Pide</span><span>Börek</span><span>Baklava</span><span>Lammkoteletts</span><span>Pizza</span>
+      <span>Döner</span><span>Dürüm</span><span>Falafel</span><span>Pide</span><span>Börek</span><span>Baklava</span><span>Lammkoteletts</span><span>Pizza</span>
+    </div></div>
+  </section>
+
+  <section class="karte" id="karte" aria-labelledby="karte-h">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="idx">01 — Speisekarte</span>
+        <h2 id="karte-h" class="display">Frisch vom Spieß.</h2>
+        <p>Vom klassischen Döner bis zum Falafel-Dürüm: Hier steht, was es im Rosental gibt. Die komplette Karte mit allen Preisen kommt direkt aus der Küche.</p>
+      </div>
+
+      <div class="board rv">
+        <div class="board-top">
+          <p class="display">Aus der <em>Arena</em>-Küche</p>
+          <p class="note">Entwurf: Preise &amp; vollständige Karte folgen vom Inhaber</p>
+        </div>
+        <div class="cols">
+          <div class="cat">
+            <h3>Vom Spieß <small>Klassiker</small></h3>
+            <div class="item"><b>Döner</b><i></i><span>–,–</span><p>Im Fladenbrot, mit Salat und Soße nach Wahl</p></div>
+            <div class="item"><b>Dürüm</b><i></i><span>–,–</span><p>Im dünnen Fladen gerollt, in verschiedenen Varianten</p></div>
+            <div class="item"><b>Dönerteller</b><i></i><span>–,–</span><p>Mit Grillgemüse</p></div>
+          </div>
+          <div class="cat">
+            <h3>Veggi <small>&amp; More</small></h3>
+            <div class="item"><b>Falafel-Dürüm <span class="tag">veggie</span></b><i></i><span>–,–</span></div>
+            <div class="item"><b>Falafel <span class="tag">veggie</span></b><i></i><span>–,–</span></div>
+            <div class="item"><b>Pide</b><i></i><span>–,–</span><p>Türkisches Schiffchen aus dem Ofen</p></div>
+            <div class="item"><b>Börek</b><i></i><span>–,–</span></div>
+            <div class="item"><b>Pizza</b><i></i><span>–,–</span><p>Italienische Pizzen</p></div>
+          </div>
+          <div class="cat">
+            <h3>Grill &amp; Süßes</h3>
+            <div class="item"><b>Lammkoteletts</b><i></i><span>–,–</span></div>
+            <div class="item"><b>Baklava</b><i></i><span>–,–</span></div>
+            <div class="item"><b>Kaffee &amp; Tee</b><i></i><span>–,–</span></div>
+          </div>
+        </div>
+        <div class="sauces"><b>Soßen</b><span>Tzatziki</span><span>Cocktail</span><span>Curry</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" id="geschichte" aria-labelledby="story-h">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="idx">02 — Seit 1995</span>
+        <h2 id="story-h" class="display">Drei Jahrzehnte Rosental.</h2>
+      </div>
+      <div class="story-grid">
+        <div class="big1995 rv" aria-hidden="true">1995<span>Rosental · Kaufbeuren</span></div>
+        <ol class="timeline">
+          <li class="rv"><p class="yr">1995</p><h3>Der erste Arena-Imbiss im Rosental</h3><p>Hier fing es an: der erste Arena-Döner in Kaufbeuren, mitten im Rosental.</p></li>
+          <li class="rv"><p class="yr">2021</p><h3>Zurück in die alten Räume</h3><p>First Arena zieht wieder in die ursprünglichen Räume, Rosental 25: modern mit Nostalgie-Flair, mit mehr Sitzplätzen als vorher.</p></li>
+          <li class="rv"><p class="yr">Heute</p><h3>Über 30 Jahre Döner in Kaufbeuren</h3><p>Döner, Dürüm, Falafel, Pide und Baklava – zum Mitnehmen oder mit Sitzplätzen oben im ersten Stock.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" aria-labelledby="rv-h">
+    <div class="wrap">
+      <div class="rv-top rv">
+        <div>
+          <span class="idx label" style="color:var(--red)">03 — Gäste</span>
+          <h2 id="rv-h" class="display" style="font-size:clamp(48px,7vw,104px);margin-top:12px">Was Gäste sagen.</h2>
+        </div>
+        <div class="score"><b class="num">4,8</b><div><div class="stars" aria-label="4,8 von 5 Sternen">★★★★★</div><small>609 Bewertungen auf Google</small></div></div>
+      </div>
+      <div class="quotes">
+        <figure class="q rv"><blockquote lang="en">Rocking the Döner world in Kaufbeuren for 30 years now, this is the place where the legend started. The first and still the best …</blockquote><figcaption><cite>Google-Bewertung (Englisch)</cite></figcaption></figure>
+        <figure class="q rv"><blockquote lang="en">I lived in kaufbeuren for 3 months in 2003. I always loved getting a doner here. Weekend lunch or a late night craving. I can't find the same thing here in Canada.</blockquote><figcaption><cite>Google-Bewertung (Englisch)</cite></figcaption></figure>
+        <figure class="q rv"><blockquote lang="en">Best döner in town. I was here for my business trip. If you are here just go and eat.</blockquote><figcaption><cite>Google-Bewertung (Englisch)</cite></figcaption></figure>
+      </div>
+      <p class="disclaim">Zitate im Original von Google, unverändert. Gesamtbewertung laut Google-Profil.</p>
+    </div>
+  </section>
+
+  <section class="visit" id="besuch" aria-labelledby="visit-h">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="idx">04 — Besuch</span>
+        <h2 id="visit-h" class="display">Komm vorbei.</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="card addr-card rv">
+          <svg class="tiles" viewBox="0 0 64 64" aria-hidden="true"><g fill="none" stroke="#f6eee1" stroke-width="1"><path d="M32 6l7.6 18.4L58 32l-18.4 7.6L32 58l-7.6-18.4L6 32l18.4-7.6z"/><path d="M13.6 13.6L32 21.2l18.4-7.6-7.6 18.4 7.6 18.4L32 42.8l-18.4 7.6 7.6-18.4z"/><circle cx="32" cy="32" r="5"/></g></svg>
+          <div>
+            <p class="label" style="color:#ff9b82;margin-bottom:16px">Adresse</p>
+            <p class="addr">Rosental 25<small>87600 Kaufbeuren</small></p>
+          </div>
+          <div class="chips"><span>Zum Mitnehmen</span><span>Vor Ort essen</span><span>1. Stock: Sitzbereich</span></div>
+          <div class="cta" style="margin-top:0">
+            <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&amp;destination=First%20Arena%20Kebap%2C%20Rosental%2025%2C%2087600%20Kaufbeuren" target="_blank" rel="noopener">Route planen</a>
+            <a class="btn btn-line" href="tel:+4983417151549">08341 7151549</a>
+          </div>
+        </div>
+        <div class="card rv">
+          <h3>Öffnungszeiten</h3>
+          <table class="hours" id="hours">
+            <tr data-d="1"><td>Montag</td><td class="num">09:30 – 22:30</td></tr>
+            <tr data-d="2"><td>Dienstag</td><td class="num">09:00 – 22:30</td></tr>
+            <tr data-d="3"><td>Mittwoch</td><td class="num">09:30 – 22:30</td></tr>
+            <tr data-d="4"><td>Donnerstag</td><td class="num">09:30 – 22:30</td></tr>
+            <tr data-d="5"><td>Freitag</td><td class="num">09:30 – 23:00</td></tr>
+            <tr data-d="6"><td>Samstag</td><td class="num">09:30 – 23:00</td></tr>
+            <tr data-d="0"><td>Sonntag</td><td class="num">09:30 – 22:00</td></tr>
+          </table>
+          <p class="disclaim">Laut Google-Profil. An Feiertagen bitte kurz anrufen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b style="color:var(--ink)">First Arena Kebap · Veggi &amp; More</b> · Rosental 25 · 87600 Kaufbeuren</p>
+    <nav aria-label="Rechtliches"><a href="#top">Impressum</a><a href="#top">Datenschutz</a><span>Entwurf: ClarusHorizon</span></nav>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-ink" href="tel:+4983417151549">Anrufen</a>
+  <a class="btn btn-red" href="https://www.google.com/maps/dir/?api=1&amp;destination=First%20Arena%20Kebap%2C%20Rosental%2025%2C%2087600%20Kaufbeuren" target="_blank" rel="noopener">Route</a>
+</div>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  // Hours: [open, close] in minutes, index = getDay() (0 = Sunday)
+  var H={0:[570,1320],1:[570,1350],2:[540,1350],3:[570,1350],4:[570,1350],5:[570,1380],6:[570,1380]};
+  var f=function(m){return String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0')};
+  function now(){var d=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Berlin'}));return {day:d.getDay(),m:d.getHours()*60+d.getMinutes()}}
+  function update(){
+    var t=now(),h=H[t.day],ot=document.getElementById('openText'),os=document.getElementById('openSub');
+    if(t.m>=h[0]&&t.m<h[1]){ot.innerHTML='<i class="dot"></i>Geöffnet';os.textContent='heute bis '+f(h[1])+' Uhr';}
+    else if(t.m<h[0]){ot.innerHTML='<i class="dot off"></i>Ab '+f(h[0]);os.textContent='heute geöffnet bis '+f(h[1])+' Uhr';}
+    else{var n=H[(t.day+1)%7];ot.innerHTML='<i class="dot off"></i>Geschlossen';os.textContent='morgen ab '+f(n[0])+' Uhr';}
+    document.querySelectorAll('#hours tr').forEach(function(r){r.classList.toggle('today',+r.dataset.d===t.day)});
+  }
+  update();setInterval(update,60000);
+
+  var nav=document.getElementById('nav');
+  addEventListener('scroll',function(){nav.classList.toggle('scrolled',scrollY>8)},{passive:true});
+
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e,i){e.style.transitionDelay=(i%3)*80+'ms';io.observe(e)});
+  } else els.forEach(function(e){e.classList.add('in')});
+  // safety: never leave content hidden (e.g. print, odd browsers)
+  addEventListener('beforeprint',function(){els.forEach(function(e){e.classList.add('in')})});
+})();
+</script>
+</body>
+</html>
