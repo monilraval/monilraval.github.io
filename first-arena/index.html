@@ -82,7 +82,8 @@ a{color:inherit;text-decoration:none}
 .eyebrow{display:flex;align-items:center;gap:12px;color:var(--ink-2)}
 .eyebrow i{display:block;width:40px;height:2px;background:var(--red)}
 .hero h1{font-size:clamp(56px,7.4vw,120px);margin:22px 0 0}
-.hero h1 .line{white-space:nowrap}
+@media (min-width:1001px){.hero h1 .line{white-space:nowrap}}
+.hero h1{overflow-wrap:anywhere}
 .hero h1 .line{display:block;overflow:hidden;padding-bottom:.04em}
 .hero h1 .line span{display:block;transform:translateY(105%);animation:rise 1s var(--ease) forwards}
 .hero h1 .line:nth-child(2) span{animation-delay:.12s}
@@ -145,11 +146,12 @@ section{scroll-margin-top:80px}
 .item:last-child{border-bottom:0}
 .item b{font-weight:700;font-size:17.5px}
 .item i{border-bottom:2px dotted #4d423a;transform:translateY(-4px)}
-.item>span{font-family:Shoulders,sans-serif;font-weight:700;font-size:20px;color:#9c8c7c}
+.item>span{font-size:13px;color:#ff7a5c}
 .item p{grid-column:1/-1;font-size:14px;color:#b8a996;margin-top:-4px}
 .tag{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#8fd39f;border:1px solid #3d6b49;border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:2px}
 .sauces{margin-top:30px;padding-top:22px;border-top:1px dashed var(--board-line);display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:#d9cbb8;font-size:14.5px}
 .sauces b{font-family:Shoulders,sans-serif;font-weight:800;font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--cream);margin-right:6px}
+.pricenote{margin-top:22px;padding:14px 18px;border-radius:14px;background:#ff7a5c;color:#1b1511;font-weight:600;font-size:15px}
 .sauces span{border:1px solid var(--board-line);border-radius:999px;padding:6px 14px}
 
 /* story */
@@ -257,13 +259,13 @@ footer a:hover{color:var(--red)}
 </head>
 <body>
 
-<div class="demo" role="note"><b>Website-Entwurf</b> von ClarusHorizon für First Arena – nicht die offizielle Seite. Inhalte aus öffentlichen Angaben, Preise folgen.</div>
+<div class="demo" role="note"><b>Website-Entwurf</b> von ClarusHorizon für First Arena – nicht die offizielle Seite.</div>
 
 <header class="nav" id="nav">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="First Arena – zum Seitenanfang">
       <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#c63a20"/><path fill="#f6eee1" d="M20 6l3.9 6.6 7.5-1.7-1.7 7.5L36.3 22l-6.6 3.9 1.7 7.5-7.5-1.7L20 38.3l-3.9-6.6-7.5 1.7 1.7-7.5L3.7 22l6.6-3.6-1.7-7.5 7.5 1.7z" transform="translate(0 -2)"/><circle cx="20" cy="20" r="5.2" fill="#c63a20"/></svg>
-      <span><b>First Arena</b><small>Kebap · Veggi &amp; More</small></span>
+      <span translate="no"><b>First Arena</b><small>Kebap · Veggi &amp; More</small></span>
     </a>
     <nav class="links" aria-label="Hauptmenü">
       <a href="#karte">Speisekarte</a>
@@ -280,12 +282,12 @@ footer a:hover{color:var(--red)}
       <div class="hero-grid">
         <div>
           <p class="eyebrow label fade"><i></i>Rosental 25 · Kaufbeuren</p>
-          <h1 id="h1" class="display">
+          <h1 id="h1" class="display" translate="no">
             <span class="line"><span>Das Original</span></span>
             <span class="line"><span>im Rosental.</span></span>
             <span class="line"><span><em>Seit 1995.</em></span></span>
           </h1>
-          <p class="lede fade d1">Der Döner, für den man in Kaufbeuren gern Schlange steht: Döner, Dürüm, Falafel, Pide und Baklava. Zum Mitnehmen oder gemütlich oben im ersten Stock.</p>
+          <p class="lede fade d1">Der Spieß wird bei uns jeden Tag von Hand frisch gesteckt, das Brot ist hausgemacht. Döner, Dürüm, Falafel, Pide und Baklava – zum Mitnehmen oder gemütlich oben im ersten Stock.</p>
           <div class="cta fade d2">
             <a class="btn btn-red" href="#karte">Speisekarte ansehen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a class="btn btn-line" href="tel:+4983417151549">08341 7151549</a>
@@ -297,7 +299,7 @@ footer a:hover{color:var(--red)}
           <div class="frame"></div>
           <span class="corner tl">Kebap</span><span class="corner tr">Veggi &amp; More</span>
           <span class="corner bl">Kaufbeuren</span><span class="corner br">Rosental 25</span>
-          <div class="stamp">
+          <div class="stamp" translate="no">
             <svg class="ring" viewBox="0 0 300 300"><defs><path id="circ" d="M150 150m-118 0a118 118 0 1 1 236 0a118 118 0 1 1 -236 0"/></defs><circle cx="150" cy="150" r="146" fill="none" stroke="#f6eee1" stroke-width="2"/><circle cx="150" cy="150" r="96" fill="none" stroke="#f6eee1" stroke-width="1.5" stroke-dasharray="2 6"/><text fill="#f6eee1" font-family="Figtree, sans-serif" font-weight="800" font-size="18"><textPath href="#circ" textLength="738" lengthAdjust="spacing">DAS ORIGINAL ✦ FIRST ARENA ✦ DÖNER SEIT 1995 ✦ </textPath></text></svg>
             <div class="core"><div><small>seit</small><b>1995</b><small>im Rosental</small></div></div>
           </div>
@@ -322,37 +324,38 @@ footer a:hover{color:var(--red)}
       <div class="head rv">
         <span class="idx">01 — Speisekarte</span>
         <h2 id="karte-h" class="display">Frisch vom Spieß.</h2>
-        <p>Vom klassischen Döner bis zum Falafel-Dürüm: Hier steht, was es im Rosental gibt. Die komplette Karte mit allen Preisen kommt direkt aus der Küche.</p>
+        <p>Vom klassischen Döner bis zum Falafel-Dürüm – mit hausgemachtem Brot und frisch gestecktem Spieß.</p>
       </div>
 
       <div class="board rv">
         <div class="board-top">
           <p class="display">Aus der <em>Arena</em>-Küche</p>
-          <p class="note">Entwurf: Preise &amp; vollständige Karte folgen vom Inhaber</p>
+          <p class="note">Spieß von Hand gesteckt · Brot hausgemacht</p>
         </div>
         <div class="cols">
           <div class="cat">
             <h3>Vom Spieß <small>Klassiker</small></h3>
-            <div class="item"><b>Döner</b><i></i><span>–,–</span><p>Im Fladenbrot, mit Salat und Soße nach Wahl</p></div>
-            <div class="item"><b>Dürüm</b><i></i><span>–,–</span><p>Im dünnen Fladen gerollt, in verschiedenen Varianten</p></div>
-            <div class="item"><b>Dönerteller</b><i></i><span>–,–</span><p>Mit Grillgemüse</p></div>
+            <div class="item"><b>Döner</b><i></i><span>✦</span><p>Im Fladenbrot, mit Salat und Soße nach Wahl</p></div>
+            <div class="item"><b>Dürüm</b><i></i><span>✦</span><p>Im dünnen Fladen gerollt, in verschiedenen Varianten</p></div>
+            <div class="item"><b>Dönerteller</b><i></i><span>✦</span><p>Mit Grillgemüse</p></div>
           </div>
           <div class="cat">
             <h3>Veggi <small>&amp; More</small></h3>
-            <div class="item"><b>Falafel-Dürüm <span class="tag">veggie</span></b><i></i><span>–,–</span></div>
-            <div class="item"><b>Falafel <span class="tag">veggie</span></b><i></i><span>–,–</span></div>
-            <div class="item"><b>Pide</b><i></i><span>–,–</span><p>Türkisches Schiffchen aus dem Ofen</p></div>
-            <div class="item"><b>Börek</b><i></i><span>–,–</span></div>
-            <div class="item"><b>Pizza</b><i></i><span>–,–</span><p>Italienische Pizzen</p></div>
+            <div class="item"><b>Falafel-Dürüm <span class="tag">veggie</span></b><i></i><span>✦</span></div>
+            <div class="item"><b>Falafel <span class="tag">veggie</span></b><i></i><span>✦</span></div>
+            <div class="item"><b>Pide</b><i></i><span>✦</span><p>Türkisches Schiffchen aus dem Ofen</p></div>
+            <div class="item"><b>Börek</b><i></i><span>✦</span></div>
+            <div class="item"><b>Pizza</b><i></i><span>✦</span><p>Italienische Pizzen</p></div>
           </div>
           <div class="cat">
             <h3>Grill &amp; Süßes</h3>
-            <div class="item"><b>Lammkoteletts</b><i></i><span>–,–</span></div>
-            <div class="item"><b>Baklava</b><i></i><span>–,–</span></div>
-            <div class="item"><b>Kaffee &amp; Tee</b><i></i><span>–,–</span></div>
+            <div class="item"><b>Lammkoteletts</b><i></i><span>✦</span></div>
+            <div class="item"><b>Baklava</b><i></i><span>✦</span></div>
+            <div class="item"><b>Kaffee &amp; Tee</b><i></i><span>✦</span></div>
           </div>
         </div>
         <div class="sauces"><b>Soßen</b><span>Tzatziki</span><span>Cocktail</span><span>Curry</span></div>
+        <p class="pricenote">Hier steht nach dem Go-live Ihre komplette Karte mit Preisen – einfach ein Foto der aktuellen Karte schicken, wir übernehmen sie 1:1.</p>
       </div>
     </div>
   </section>
@@ -368,7 +371,8 @@ footer a:hover{color:var(--red)}
         <ol class="timeline">
           <li class="rv"><p class="yr">1995</p><h3>Der erste Arena-Imbiss im Rosental</h3><p>Hier fing es an: der erste Arena-Döner in Kaufbeuren, mitten im Rosental.</p></li>
           <li class="rv"><p class="yr">2021</p><h3>Zurück in die alten Räume</h3><p>First Arena zieht wieder in die ursprünglichen Räume, Rosental 25: modern mit Nostalgie-Flair, mit mehr Sitzplätzen als vorher.</p></li>
-          <li class="rv"><p class="yr">Heute</p><h3>Über 30 Jahre Döner in Kaufbeuren</h3><p>Döner, Dürüm, Falafel, Pide und Baklava – zum Mitnehmen oder mit Sitzplätzen oben im ersten Stock.</p></li>
+          <li class="rv"><p class="yr">2024</p><h3>30 Jahre First Arena</h3><p>Jubiläum im Rosental 25 – mit einem großen Dankeschön an die Stammgäste.</p></li>
+          <li class="rv"><p class="yr">Heute</p><h3>Spieß von Hand, Brot aus dem eigenen Ofen</h3><p>Döner, Dürüm, Falafel, Pide und Baklava – zum Mitnehmen oder mit Sitzplätzen oben im ersten Stock.</p></li>
         </ol>
       </div>
     </div>
